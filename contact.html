@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - KAPASA MAKASA UNIVERSITY</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="kmu_logo.svg" alt="KAPASA MAKASA UNIVERSITY Logo">
+                <span>KAPASA MAKASA UNIVERSITY</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Contact KAPASA MAKASA UNIVERSITY</h1>
+            <p>Get in touch with us for admissions, inquiries, or partnerships</p>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h3>Address</h3>
+                        <p>Great North Road<br>
+                        Chinsali<br>
+                        Zambia</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-details">
+                        <h3>Phone</h3>
+                        <p>Main Office: 0767080270<br>
+                        Admissions: 0767080270<br>
+                        WhatsApp: 0767080270</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p>General: threat23@gmail.com<br>
+                        Admissions: threat23@gmail.com<br>
+                        Support: naomimapalonamusokwe@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div class="contact-details">
+                        <h3>Office Hours</h3>
+                        <p>Monday - Friday: 8:00 AM - 4:00 PM<br>
+                        Saturday: 9:00 AM - 12:00 PM<br>
+                        Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="admissions">Admissions Inquiry</option>
+                            <option value="general">General Information</option>
+                            <option value="tour">Campus Tour Request</option>
+                            <option value="employment">Employment Opportunities</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <h2>Find Us</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <img src="https://picsum.photos/seed/map/800/400.jpg" alt="School Location Map">
+                    <div class="map-overlay">
+                        <p>📍 KAPASA MAKASA UNIVERSITY<br>123 Education Boulevard</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="emergency-contact">
+            <div class="emergency-content">
+                <h2>Emergency Contact</h2>
+                <p>For urgent matters outside office hours, please contact:</p>
+                <div class="emergency-info">
+                    <div class="emergency-item">
+                        <h3>Emergency Hotline</h3>
+                        <p class="emergency-number">0767080270</p>
+                        <p>Available 24/7 for emergencies</p>
+                    </div>
+                    <div class="emergency-item">
+                        <h3>Campus Security</h3>
+                        <p class="emergency-number">0767080270</p>
+                        <p>Campus security and safety concerns</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>KAPASA MAKASA UNIVERSITY</h3>
+                <p>Building tomorrow's leaders today</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📧 threat23@gmail.com</p>
+                <p>📞 0767080270 (Call or WhatsApp)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 KAPASA MAKASA UNIVERSITY. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
